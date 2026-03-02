@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS projects (
+  id SERIAL PRIMARY KEY,
+  author_name VARCHAR(100) NOT NULL,
+  title VARCHAR(200) NOT NULL,
+  description TEXT NOT NULL,
+  url VARCHAR(500),
+  color VARCHAR(20) NOT NULL DEFAULT 'yellow',
+  rotation FLOAT NOT NULL DEFAULT 0,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
